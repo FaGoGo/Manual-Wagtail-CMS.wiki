@@ -67,5 +67,3 @@ Páginas envejeciendo
 Sección Propiedades  
 Colecciones  
 Configuración de sitio
-
--a
