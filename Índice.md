@@ -1,5 +1,4 @@
 ## Índice
-***
 
 ¿Qué es el administrador CMS?  
 Acceso al sistema  
@@ -67,3 +66,6 @@ Páginas envejeciendo
 Sección Propiedades  
 Colecciones  
 Configuración de sitio
+
+***
+Pribar l
