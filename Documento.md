@@ -1,0 +1,2 @@
+
+Tal como el nombre de este componente, su función es mostrar algún documento que se deba adjuntar dentro de una página, para subir previamente el documento, se debe ingresar a la sección de documentos, seleccionar el botón de la esquina derecha superior y una vez antes de agregar el documento se debe seleccionar la colección correspondiente al contenido, para más facilidad se puede subir el documento directo desde dentro de la página que se está agregando o editando. Estos documentos también se pueden agregar en un texto marcado.
