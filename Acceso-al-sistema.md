@@ -1,0 +1,2 @@
+Acceso al sistema  
+El ingreso al Administrador de Wagtail se realizará desde la siguiente dirección electrónica: https://cms.monterrey.gob.mx/wadmin/ en la cual, una vez que usted se identifique como usuario autorizado (se le proporcionará una cuenta por parte de la Dirección de Gobierno Digital una vez que se envíe su correo por medio de oficio solicitando usuario y estar previamente capacitado para su uso), podrá ingresar al sistema.
