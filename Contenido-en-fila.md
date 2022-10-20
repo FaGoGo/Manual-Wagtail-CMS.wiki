@@ -1,0 +1,2 @@
+
+Cuando se requiere poner información a un mismo nivel o ya sea solo por cuestión de diseño se puede hacer uso de este componente que añade el contenido en columnas, se recomienda el uso de este componente, en textos con imágenes o tarjetas de texto/imagen. A este componente en particular tiene la opción de agregarle un color de fondo y/o al texto (véase la referencia de la paleta en: https://quasar.dev/style/color-palette).
