@@ -1,0 +1,2 @@
+
+El componente podría parecer a simple vista el mismo que Galería de imágenes con texto marcado, pero a diferencia del Mosaico es que no es interactivo, sus imágenes son estáticas y además se muestra un fondo en esta sección un poco más sombreado, para agregar las imágenes se selecciona primero el componente de mosaico con imágenes con texto marcado y dentro de este mismo se selecciona la única opción de agregar imagen con texto marcado y finalmente se agrega la imagen, algún título y una descripción opcional con su enlace o documento.
