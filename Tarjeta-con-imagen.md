@@ -1,0 +1,2 @@
+
+Este componente muestra una tarjeta con imagen, título y descripción, se recomienda su uso cuando se tenga alguna imagen a las cual agregarle un título y un texto donde se quiera resaltar esta información y darle una presentación diferente a la de una Imagen con texto marcado o una Imagen con descripción, para agregarse solamente es necesario seleccionarlo y dentro de este mismo componente agregar una imagen, el título y su descripción las cuales se añaden por separado, para este componente también se puede insertar un enlace interno o externo.
