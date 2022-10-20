@@ -1,0 +1,10 @@
+Iniciaremos con el uso del componente de Encabezado, este tiene un campo de texto para escribir el encabezado y una barra de herramientas de etiqueta, para elegir correctamente la etiqueta hay que tomar en cuenta que al utilizar la etiqueta H2 lo que le informamos a Google es que bajo su dominio se encontrarán los extractos más importantes del cuerpo del texto. Esta etiqueta puede a su vez contener sub-apartados.  
+Se pueden utilizar todas las que se necesiten dentro de una misma página, pero siempre en orden y en forma natural, que aporte calidad y organización al contenido, por ejemplo, siempre comenzamos con un título en H2, luego debemos seguir con H3, H4, etc. Al crear un nuevo párrafo dentro de la etiqueta H2 deberemos seguir entonces por la etiqueta H3, H4, etc. Siguiendo un razonamiento lógico, H2 señalará el nivel más alto o más importante de jerarquía y luego vendrán los demás niveles que ésta puede contener en su interior. Siguiendo estos puntos se tendrá claro el uso adecuado de las etiquetas H:  
+* Siempre que precises marcar las diferentes secciones de contenido dentro de tus artículos, utiliza Etiquetas H3. No importa cuántas, siempre que atiendan a la necesidad de tu artículo.
+* Tus etiquetas H no deben introducirse de manera forzada, mejor si son naturales a la vez que relevantes para el tema que abordas.
+* Las etiquetas son un llamador, deben servirte para despertar el interés de tus lectores. No muestres en ellas toda la información, genera curiosidad para que continúen leyendo.
+* Conserva las jerarquías de las Etiquetas, evitar saltear niveles: H2, H3, H4 y así sucesivamente.
+* Actualiza tus etiquetas H cada vez que actualizas el contenido de tus artículos. De esta forma Google advertirá con mayor facilidad los cambios ingresados.
+* Redacta tus etiquetas H optimizándolas en función de los featured snippets. Piensa en preguntas frecuentes que los usuarios formulan.  
+
+Es importante hacer hincapié en el uso adecuado de las mayúsculas y minúsculas, tanto en títulos como el texto que se añada, mayúsculas únicamente al inicio de un párrafo, algún nombre propio o siglas.
