@@ -1,0 +1,2 @@
+ 
+Si se desea agregar un conjunto de tarjetas con imagen, este componente sería el adecuado, ya que permite agregar varias tarjetas con imagen dentro de una misma sección, para hacer uso de este componente solo se necesita seleccionar el componente de mosaico de tarjetas con imagen y dentro de este agregar las tarjetas con imagen, respectivamente dentro de cada tarjeta se agregaría la imagen, título y descripción.
