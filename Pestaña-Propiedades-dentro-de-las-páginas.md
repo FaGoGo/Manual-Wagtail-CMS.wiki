@@ -1,0 +1,3 @@
+
+Esta pestaña tiene la funcionalidad de publicar o despublicar una página, en el campo de publicación programada eligiendo la fecha y hora de inicio y la fecha y hora de expiración.
+Otra de sus opciones es que si deseas agregarla en el menú, previamente marcado en la pestaña ‘Promocionar’ también puede tener un color e icono de identificación (véase la referencia del icono en: https://fonts.google.com/icons , si es necesario agregar un nuevo icono se solicita a la Secretaría de Innovación y Gobierno Abierto  al correo electrónico: [soporte.cms@monterrey.gob.mx](mailto:soporte.cms@monterrey.gob.mx) ) y seleccionando un color existente (véase la referencia de la paleta en: https://quasar.dev/style/color-palette).
