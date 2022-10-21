@@ -1,5 +1,5 @@
-Manejo de Páginas  
-Una vez posicionado dentro de la carpeta correcta donde quieres añadir la página hija en la parte superior de la pantalla en donde te encuentras se mostrarán las opciones disponibles dentro de la carpeta ya sea:  
+ 
+Una vez posicionado dentro de la carpeta correcta donde quieres realizar cambios o adiciones, en la parte superior de la pantalla en donde te encuentras se mostrarán las opciones disponibles dentro de la carpeta ya sea:  
 * Editar
 * Ver en vivo
 * Añadir página hija  
