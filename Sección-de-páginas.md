@@ -1,4 +1,4 @@
-Sección Páginas  
+
 Esta sección cuenta con un submenú que muestra las carpetas raíz de los sitios a los que se tendrá acceso, estas se organizan según un diagrama de árbol en carpetas en donde la página principal es la raíz y las opciones en los menús y su demás contenido vendrían siendo sus páginas hijas.
 Dentro de la carpeta Raíz del sitio se encuentran las secciones que complementan la página de inicio, así como páginas hijas de ésta, dentro de estas carpetas, grupos y páginas podrás crear páginas hijas u otro grupo de páginas respetando el orden de jerarquía y según el tipo de página permitido.
 La jerarquía principal del sitio inicia con la carpeta raíz, donde se inicia la creación de contenido,  las opciones disponibles de tipos de páginas que puedes crear dentro de ella se encuentran:  
